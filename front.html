@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Helping Hands NGO</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: 'Segoe UI', sans-serif;
+    }
+
+    body {
+      line-height: 1.6;
+    }
+
+    header {
+      background: #2E8B57;
+      color: white;
+      padding: 20px 0;
+      text-align: center;
+    }
+
+    nav {
+      display: flex;
+      justify-content: center;
+      gap: 30px;
+      background: #1e5e3d;
+      padding: 10px;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    nav a:hover {
+      text-decoration: underline;
+    }
+
+    section {
+      padding: 30px;
+    }
+
+    .home, .about, .form-section {
+      max-width: 900px;
+      margin: auto;
+    }
+
+    .form-section form {
+      display: flex;
+      flex-direction: column;
+      gap: 15px;
+      margin-top: 20px;
+    }
+
+    .form-section input, .form-section textarea {
+      padding: 10px;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+    }
+
+    .form-section button {
+      background: #2E8B57;
+      color: white;
+      border: none;
+      padding: 12px;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+
+    .form-section button:hover {
+      background: #246a45;
+    }
+
+    footer {
+      background: #2E8B57;
+      color: white;
+      text-align: center;
+      padding: 15px;
+      margin-top: 40px;
+    }
+
+    @media (max-width: 600px) {
+      nav {
+        flex-direction: column;
+      }
+
+      nav a {
+        padding: 10px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Helping Hands NGO</h1>
+    <p>Serving Humanity with Compassion</p>
+  </header>
+
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#volunteer">Volunteer</a>
+    <a href="#about">About Us</a>
+  </nav>
+
+  <!-- Home Section -->
+  <section id="home" class="home">
+    <h2>Welcome to Helping Hands</h2>
+    <p>
+      We are a non-profit organization dedicated to improving lives and supporting communities in need.
+      Our mission is to create a better world by empowering individuals and providing support through various initiatives.
+    </p>
+    <p>
+      Join us in making a difference—every small effort counts.
+    </p>
+  </section>
+
+  <!-- Volunteer Form -->
+  <section id="volunteer" class="form-section">
+    <h2>Volunteer With Us</h2>
+    <p>Fill the form below and be part of our next mission!</p>
+    <form>
+      <input type="text" name="name" placeholder="Full Name" required />
+      <input type="email" name="email" placeholder="Email Address" required />
+      <input type="tel" name="phone" placeholder="Phone Number" required />
+      <textarea name="message" rows="4" placeholder="Why do you want to volunteer?" required></textarea>
+      <button type="submit">Submit</button>
+    </form>
+  </section>
+
+  <!-- About Us -->
+  <section id="about" class="about">
+    <h2>About Us</h2>
+    <p>
+      Helping Hands was founded in 2010 with the goal of bringing positive change to underprivileged communities.
+      Over the years, we have successfully run campaigns related to health, education, disaster relief, and women empowerment.
+    </p>
+    <p>
+      We work with dedicated volunteers and partner organizations to ensure our initiatives reach those who need them the most.
+      Transparency, compassion, and integrity are at the heart of everything we do.
+    </p>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Helping Hands NGO. All Rights Reserved.</p>
+  </footer>
+
+</body>
+</html>
